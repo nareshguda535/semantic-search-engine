@@ -1,0 +1,7 @@
+Unity Catalog Governance
+Unity Catalog provides centralised governance for data and AI assets across
+workspaces. Access is governed with grants at catalog, schema, table and
+column level, and every grant is recorded in an audit log. It also tracks
+lineage automatically, so you can see which jobs and notebooks produced or
+consumed a table. Governing access through a single metastore replaces
+per-workspace access lists and simplifies compliance reporting.

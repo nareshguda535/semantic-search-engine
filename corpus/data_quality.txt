@@ -1,0 +1,8 @@
+Data Quality Checks
+Data quality checks validate that data meets expectations before it is
+promoted for consumption. Typical checks include schema conformance,
+null-rate thresholds on key columns, uniqueness of business keys,
+freshness, and volume anomaly detection. Frameworks such as Great
+Expectations express these checks as declarative expectations that run in
+the pipeline and fail the gate when data does not conform, quarantining
+bad records for investigation.

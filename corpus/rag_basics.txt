@@ -1,0 +1,8 @@
+Retrieval Augmented Generation Basics
+Retrieval augmented generation grounds a language model in external
+documents: the corpus is chunked, embedded, and stored in a vector index,
+and at question time the most similar chunks are retrieved and placed in
+the prompt as context. Good chunking, embedding quality, and top-k
+selection determine answer quality more than prompt wording. A RAG system
+should cite its sources and refuse to answer when retrieval finds nothing
+relevant, which reduces hallucination.

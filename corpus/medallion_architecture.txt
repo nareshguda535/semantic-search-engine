@@ -1,0 +1,7 @@
+Medallion Architecture
+The medallion architecture organises a lakehouse into bronze, silver and
+gold layers. Bronze holds raw ingested data in its original form, silver
+holds cleaned and conformed records with deduplication applied, and gold
+holds aggregated, business-ready tables optimised for reporting. Each
+layer raises data quality and trust, and pipelines promote data between
+layers with validation gates.

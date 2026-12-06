@@ -1,0 +1,8 @@
+Structured Streaming and Watermarks
+Structured Streaming processes data continuously as micro-batches with the
+same DataFrame API used for batch jobs. Event time handling is central:
+watermarks define how late data can arrive before a window is closed and
+its state discarded. Setting a watermark bounds state growth for windowed
+aggregations while still accepting late events within the threshold.
+Checkpointing to durable storage gives exactly-once fault recovery for
+streaming queries.

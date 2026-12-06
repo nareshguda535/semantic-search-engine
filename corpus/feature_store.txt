@@ -1,0 +1,7 @@
+Feature Stores for Machine Learning
+A feature store is a central repository for curated machine learning
+features, with an offline store for training data and an online store for
+low-latency serving. Its main job is consistency: the same feature
+definitions feed model training and prediction, preventing training-serving
+skew. Point-in-time joins in the offline store prevent label leakage by
+reconstructing feature values as they were at prediction time.

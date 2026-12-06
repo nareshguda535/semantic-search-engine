@@ -1,0 +1,7 @@
+Kafka Fundamentals
+Apache Kafka is a distributed event streaming platform built around an
+append-only log. Producers publish records to topics, topics are split into
+partitions for parallelism, and consumer groups read records while Kafka
+tracks their offsets. Retention is time or size based and independent of
+consumption, which lets new consumers replay history. Kafka is commonly
+used for ingestion, event-driven microservices and stream processing.

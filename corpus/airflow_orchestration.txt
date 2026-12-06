@@ -1,0 +1,7 @@
+Workflow Orchestration with Airflow
+Apache Airflow schedules and monitors workflows defined as directed
+acyclic graphs of tasks in Python. Operators run SQL, Spark jobs or API
+calls; sensors wait for upstream data to land. Airflow handles retries,
+backfills, alerting and dependency management, and its web UI shows run
+history and logs. It is an orchestration tool, not a data processing
+engine: the heavy work happens in the systems its tasks trigger.

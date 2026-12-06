@@ -1,0 +1,8 @@
+Spark Performance Tuning
+Optimizing Spark jobs starts with reducing shuffle: wide transformations
+like groupBy and join force data across the network, so filtering early and
+using broadcast joins for small tables cuts shuffle volume dramatically.
+Other levers include tuning partition counts to avoid skew, caching reused
+DataFrames, choosing the right file sizes, and enabling adaptive query
+execution so Spark can coalesce partitions and handle skewed joins at
+runtime. Monitoring the Spark UI helps find straggler tasks and spill.

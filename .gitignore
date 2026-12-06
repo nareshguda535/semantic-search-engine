@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Serialized indexes are rebuilt from corpus/ on startup — never committed
+*.faiss
+*.index
+
+*.log
+.DS_Store

@@ -1,0 +1,8 @@
+Delta Lake Time Travel
+Delta Lake records every change to a table in a transaction log, which makes
+time travel possible: you can query an older snapshot of the table by version
+number or by timestamp. Time travel supports auditing, reproducing reports,
+and rolling back accidental deletes or bad merges. The retention of old
+versions is controlled by the vacuum operation and the deleted file
+retention period. Querying a snapshot uses the VERSION AS OF or TIMESTAMP
+AS OF syntax in Spark SQL.
